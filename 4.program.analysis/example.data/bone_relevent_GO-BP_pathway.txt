@@ -1,0 +1,34 @@
+osteoblast differentiation
+osteoblast proliferation
+osteoclast differentiation
+positive regulation of osteoblast differentiation
+positive regulation of osteoblast proliferation
+positive regulation of osteoclast differentiation
+regulation of osteoblast differentiation
+regulation of osteoblast proliferation
+regulation of osteoclast differentiation
+bone development
+bone growth
+bone mineralization
+bone morphogenesis
+cartilage development involved in endochondral bone morphogenesis
+endochondral bone growth
+endochondral bone morphogenesis
+negative regulation of bone mineralization
+negative regulation of bone resorption
+regulation of bone mineralization
+regulation of bone remodeling
+regulation of bone resorption
+skeletal system development
+regulation of transforming growth factor beta receptor signaling pathway
+transforming growth factor beta receptor signaling pathway
+BMP signaling pathway
+MAPK?cascade
+regulation?of?MAPK?cascade
+positive?regulation?of?MAPK?cascade
+negative regulation of MAPK cascade
+regulation of Wnt signaling pathway
+Wnt signaling pathway
+cell-cell signaling by wnt
+Notch signaling pathway
+fibroblast growth factor receptor signaling pathway

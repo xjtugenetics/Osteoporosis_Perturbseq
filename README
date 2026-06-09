@@ -1,0 +1,19 @@
+##Osteoporosis_Perturbseq
+
+This folder contains analytical scripts for the functional screening of osteoporosis-associated promoter variants with enhancer-like activity, by integrating STARR-seq and single-cell Perturb-seq techniques. The pipeline consists of four analytical modules:
+
+a) Assess the enhancer-like activity and allele-biased enhancer-like reporter activity of osteoporosis-associated promoter SNPs by STARR-seq.
+
+b) Identify endogenous enhancer activities and cis-regulatory target genes of allele-biased Epromoter SNPs using single-cell Perturb-seq data.
+
+c) Perform consensual non-negative matrix factorization (cNMF) analysis on Perturb-seq profiles to link allele-biased Epromoter SNPs to downstream transcriptional programs and construct a variant-to-program (V2P) regulatory map.
+
+d) Analyze key transcriptional mediators (transcription factors) underlying the V2P map, including co-expression analysis of Perturb-seq profiles, allele-biased transcription factor motif disruption prediction, promoter motif enrichment analysis of program-coexpressed genes, and TF-program regulatory enrichment analysis.
+
+For any questions or problems, please contact: yangtielin@mail.xjtu.edu.cn
+
+##Authors
+Xiao-Rong Zhou#, Xiao-Feng Chen#, Yuan-Yuan Duan#, Chao Song#, Yu-Hua Jing#, Hao-Ping Cai#, Xin-Hao Li#, Yan Zhang#, Shan-Shan Dong#, Nai-Ning Wang#, Meng Li#, Yan Guo#, Tie-Lin Yang#. (Key Laboratory of Biomedical Information Engineering of Ministry of Education, Biomedical Informatics & Genomics Center, School of Life Science and Technology, Xi'an Jiaotong University, Xi'an, Shaanxi, China, 710049)
+
+##Reference
+Xiao-Rong Zhou#, Xiao-Feng Chen#, Yuan-Yuan Duan#, Chao Song#, Yu-Hua Jing#, Hao-Ping Cai#, Xin-Hao Li#, Yan Zhang#, Shan-Shan Dong#, Nai-Ning Wang#, Meng Li#, Yan Guo#, Tie-Lin Yang#. Functional screening of osteoporosis-associated promoter variants with enhancer-like activity reveals convergence on bone-relevant ⁠ transcriptional programs (in submission)

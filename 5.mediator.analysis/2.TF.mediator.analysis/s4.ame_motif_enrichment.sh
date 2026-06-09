@@ -1,0 +1,1 @@
+cut -f1 8.bone.related.clusters.top300.genes.control|sort|uniq|while read m;do ~/software/meme-5.5.6/bin/ame --evalue-report-threshold 1000000 --method ranksum --control $m\.clusters.top300.genes.control.genes.GC.expression.matched.fa --o $m\.ame_out $m\.clusters.top300.genes.sequence.fa ~/software/meme-5.5.6/motif/JASPAR2024.motif.meme;done
